@@ -17,29 +17,25 @@ Per il momento proviamo la navigazione tra pagine standard/base
 
 ## Pezzi di codice 
 
-`
-var window = Application.Current.Windows.FirstOrDefault(w => w.Page  is n_PrimaFinestra);
-`
-`
-private void OnApriPrima(object sender, EventArgs e)
-	{ 
-		var secondaNavigazione = new Window
-		{
-			Page = new n_SecondaFinestra()
-		};
-		Application.Current.OpenWindow(secondaNavigazione);
-	}
-`
-`
-private void OnIndietroFinestra(object sender, EventArgs e)
-	{
-		var window = this.GetParentWindow();
-		if (window is not null)
-			Application.Current.CloseWindow(window);
-	}
-`
+ 
+var window = Application.Current.Windows.FirstOrDefault(w => w.Page  is n_PrimaFinestra);  
+ 
+private void OnApriPrima(object sender, EventArgs e)  
+	{   
+		var secondaNavigazione = new Window  
+		{  
+			Page = new n_SecondaFinestra()  
+		};  
+		Application.Current.OpenWindow(secondaNavigazione);  
+	}  
+ 
 
-`
+private void OnIndietroFinestra(object sender, EventArgs e)  
+	{  
+		var window = this.GetParentWindow();  
+		if (window is not null)  
+			Application.Current.CloseWindow(window);  
+	}  
 
 
 ## Esempi 
