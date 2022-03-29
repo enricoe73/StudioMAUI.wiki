@@ -10,9 +10,11 @@ Per il momento proviamo la navigazione tra pagine standard/base
 - n_PrimaFinestra come prima finestra di navigazione (metodo base)
 - n_SecondaFinestra come seconda finestra di navigazione  (metodo base)
 
-## Da fare
+## NavigationPage
+La navigazione con NavigationPage consiste nell'attribuire alla main page una finestra di tipo NavigationPage. Dopo di che l'applicazione mostra il pulsante indietro. La navigazione può comunque essere realizzata manualmente (ex : await Variables.nv.PopAsync();	).
 
-- Navigazione con NavigationPage
+## Da fare
+ 
 - Navigazione con Shell
 
 ## Pezzi di codice 
