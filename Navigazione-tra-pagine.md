@@ -13,9 +13,17 @@ Per il momento proviamo la navigazione tra pagine standard/base
 ## NavigationPage
 La navigazione con NavigationPage consiste nell'attribuire alla main page una finestra di tipo NavigationPage. Dopo di che l'applicazione mostra il pulsante indietro. La navigazione può comunque essere realizzata manualmente (ex : await Variables.nv.PopAsync();	).
 
+
+## Shell
+
+L'aggiunta della shell è stata fatta partendo dall'esempio di  https://ballardchalmers.com/2022/02/09/net-maui-deep-dive-part-two-building-our-maui-app/
+che include anche concetti di Model-View-ViewModel (MVVM) https://docs.microsoft.com/it-it/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm
+
+
+
 ## Da fare
  
-- Navigazione con Shell
+- Flyouyt della shell
 
 ## Pezzi di codice 
 
