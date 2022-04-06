@@ -25,7 +25,7 @@ Le funzionalità della shell sono equivalenti a quelle di Xamarin è possibile u
 
 ## Da fare
  
-- Flyouyt della shell
+- Utilizzo delle rotte per navigare dentro la shell
 
 ## Pezzi di codice 
 
