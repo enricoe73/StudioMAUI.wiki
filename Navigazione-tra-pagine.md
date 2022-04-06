@@ -21,6 +21,7 @@ che include anche concetti di Model-View-ViewModel [(MVVM)](https://docs.microso
 
 La navigazione avviene tra routes, come indicato nella presentazione della [shell](https://devblogs.microsoft.com/dotnet/announcing-net-maui-preview-12/)
 
+Le funzionalità della shell sono equivalenti a quelle di Xamarin è possibile usare come riferimento [Xaminals](https://docs.microsoft.com/en-us/samples/xamarin/xamarin-forms-samples/userinterface-xaminals/)
 
 ## Da fare
  
