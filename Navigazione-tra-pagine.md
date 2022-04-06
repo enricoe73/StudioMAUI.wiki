@@ -16,9 +16,10 @@ La navigazione con NavigationPage consiste nell'attribuire alla main page una fi
 
 ## Shell
 
-L'aggiunta della shell è stata fatta partendo dall'esempio di  https://ballardchalmers.com/2022/02/09/net-maui-deep-dive-part-two-building-our-maui-app/
-che include anche concetti di Model-View-ViewModel (MVVM) https://docs.microsoft.com/it-it/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm
+L'aggiunta della shell è stata fatta partendo dall'esempio di  [ballardchalmers](https://ballardchalmers.com/2022/02/09/net-maui-deep-dive-part-two-building-our-maui-app/)
+che include anche concetti di Model-View-ViewModel [(MVVM)](https://docs.microsoft.com/it-it/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm)
 
+La navigazione avviene tra routes, come indicato nella presentazione della [shell](https://devblogs.microsoft.com/dotnet/announcing-net-maui-preview-12/)
 
 
 ## Da fare
